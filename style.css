@@ -1,0 +1,88 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial, sans-serif;
+  background:#0f172a;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+  padding:20px;
+}
+
+.container{
+  background:white;
+  width:100%;
+  max-width:500px;
+  padding:30px;
+  border-radius:15px;
+  box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+h1{
+  text-align:center;
+  margin-bottom:25px;
+  color:#0f172a;
+}
+
+form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+input,
+select,
+textarea{
+  padding:14px;
+  border:1px solid #ccc;
+  border-radius:10px;
+  font-size:16px;
+}
+
+textarea{
+  resize:none;
+  height:120px;
+}
+
+button{
+  background:#2563eb;
+  color:white;
+  border:none;
+  padding:15px;
+  border-radius:10px;
+  font-size:16px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+button:hover{
+  background:#1d4ed8;
+}
+.qr-modal{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.7);
+  display:none;
+  justify-content:center;
+  align-items:center;
+}
+
+.qr-box{
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  text-align:center;
+}
+
+#qrcode{
+  margin:20px auto;
+}
+
+#btnPagado{
+  margin-top:20px;
+}

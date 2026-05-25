@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario Web</title>
+
+  <!-- SweetAlert -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Solicitud de Página Web</h1>
+
+    <form id="formulario">
+
+      <input
+        type="text"
+        id="nombre"
+        placeholder="Nombre completo"
+        required
+      >
+
+      <input
+        type="text"
+        id="celular"
+        placeholder="Número celular"
+        required
+      >
+
+      <input
+        type="email"
+        id="email"
+        placeholder="Correo electrónico"
+        required
+      >
+
+      <select id="tipoPagina" required>
+        <option value="">Seleccione tipo</option>
+        <option value="landing">Landing Page</option>
+        <option value="empresa">Página Empresa</option>
+        <option value="ecommerce">Tienda Online</option>
+        <option value="blog">Blog</option>
+      </select>
+
+      <textarea
+        id="descripcion"
+        placeholder="Describe tu proyecto"
+        required
+      ></textarea>
+
+      <button type="submit">
+        Enviar Pedido
+      </button>
+
+    </form>
+<div id="qrModal" class="qr-modal">
+
+  <div class="qr-box">
+
+    <h2>Escanea para pagar</h2>
+
+    <div id="qrcode"></div>
+
+    <button id="btnPagado">
+      Ya pagué
+    </button>
+
+  </div>
+
+</div>
+  </div>
+
+  <script src="script.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</body>
+</html>
